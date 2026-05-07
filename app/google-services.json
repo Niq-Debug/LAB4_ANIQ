@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544632687808",
+    "project_id": "lab4-aniq-9eb5a",
+    "storage_bucket": "lab4-aniq-9eb5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544632687808:android:23976455d88f30386db125",
+        "android_client_info": {
+          "package_name": "com.example.lab4_aniq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfzzzV9Hat2HLmPpUfdMqIaxw69M6ReyY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
